@@ -10,7 +10,7 @@
 <body>
 <main>
   <h1>Hub Finder Privacy Policy</h1>
-  <p class="meta">Effective date: December 2, 2026</p>
+  <p class="meta">Effective date: December 3, 2026</p>
 
   <p>This Privacy Policy applies to the Hub Finder app for iOS and Android (the "App"), operated by the developer of Hub Finder ("we", "us"). It explains what information the App collects, why, who processes it, and the choices and rights you have.</p>
 
@@ -19,7 +19,7 @@
     <ul>
       <li>Hub Finder has no accounts and no login. We never ask for your name, email, phone number, contacts, photos or location.</li>
       <li>The App does not show ads and does not track you across other companies' apps or websites. We do not sell your data.</li>
-      <li>We collect usage analytics, crash reports, performance data and subscription status through Google Firebase and RevenueCat, linked to random identifiers on your device.</li>
+      <li>We collect usage analytics, crash reports, performance data, subscription status and your approximate location (country, region or city, derived from your IP address, never GPS) through Google Firebase and RevenueCat, linked to random identifiers on your device.</li>
       <li>Subscriptions are paid through the App Store or Google Play. We never see your payment card.</li>
       <li>To ask for deletion or any other privacy request, email <a href="mailto:berkspar@icloud.com">berkspar@icloud.com</a>.</li>
     </ul>
@@ -33,19 +33,21 @@
   <h3>2.1 Usage and analytics data (Google Analytics for Firebase)</h3>
   <p>We record how the App is used so we can understand which features work and improve them. This includes:</p>
   <ul>
-    <li>Events such as opening the App, viewing screens (trending, repository, user and organization pages), steps of the onboarding, starting a focus session, using notifications and digests, and viewing, closing or completing a purchase in the paywall.</li>
-    <li>Settings and choices stored as user properties, such as whether you are a subscriber, the goals you picked in the onboarding, whether notifications are enabled, the system theme, and whether you entered a GitHub username (only "yes" or "no", never the username itself).</li>
+    <li>Events such as opening the App, viewing screens (trending, repository, user and organization pages), steps of the onboarding, starting and completing a focus session, using notifications and the daily digest, and viewing, closing or completing a purchase in the paywall. Event details are limited to fixed categories (for example where a screen was opened from, or the position of a repository in the trending list).</li>
+    <li>Settings and choices stored as user properties: whether you are a subscriber, whether the daily digest is on, the goals you picked in the onboarding, whether notifications are enabled, the system theme, whether you entered a GitHub username (only "yes" or "no", never the username itself), whether the build came from the store or a test channel, and which variant of a feature experiment you are in.</li>
+    <li>For the daily digest: the topics you choose, that is, the names of the areas (for example "Mobile") and programming languages (for example "Rust") you follow.</li>
     <li>For the repository watchlist, when that feature is available to you: the full name of the public GitHub repositories you add or remove (for example <code>owner/repository</code>).</li>
-    <li>Device and app information collected automatically by Firebase: device model, operating system and version, app version, language, approximate country or region derived from your IP address, and the app instance identifier.</li>
+    <li>Device and app information collected automatically by Firebase: device model, operating system and version, app version, language and the app instance identifier.</li>
+    <li>Approximate location: Google Analytics derives your country, region and city from a masked version of your IP address. The App does not use GPS or the location permission and never asks for your precise location.</li>
     <li>On Android, the device advertising ID may be read by Google Analytics for Firebase. We use it only for analytics, not for advertising. On iOS, the App does not ask for permission to track you, so it does not access the advertising identifier (IDFA).</li>
   </ul>
-  <p>We do not send to analytics the text you type, the names of GitHub users you search for, your GitHub username, or the content of your to-dos.</p>
+  <p>We do not send to analytics the text you type, the names of GitHub users you search for, or your GitHub username.</p>
 
   <h3>2.2 Crash and diagnostic data (Firebase Crashlytics)</h3>
   <p>If the App crashes or hits an error, Crashlytics collects a crash report: stack trace, device model, operating system version, app version, free memory and disk space, device orientation, and a Crashlytics installation identifier. We use it only to find and fix bugs.</p>
 
   <h3>2.3 Performance data (Firebase Performance Monitoring)</h3>
-  <p>Firebase Performance Monitoring automatically measures how fast the App starts, how screens render and the timing of network requests it can observe, together with device model, operating system and app version. We use it only to make the App faster and more reliable.</p>
+  <p>Firebase Performance Monitoring automatically measures how fast the App starts, how screens render and the timing of network requests it can observe, together with device model, operating system, app version and the country derived from your IP address. We use it only to make the App faster and more reliable.</p>
 
   <h3>2.4 Notifications and app configuration (Firebase Cloud Messaging, In-App Messaging and Remote Config)</h3>
   <p>If you allow notifications, Firebase Cloud Messaging creates a push token for your device so we can send notifications. Firebase In-App Messaging and Remote Config use a Firebase installation identifier to show in-app messages and to turn features on or off. Reminders such as focus timers are scheduled locally on your device.</p>
@@ -53,8 +55,8 @@
   <h3>2.5 Purchases and subscriptions (RevenueCat, App Store and Google Play)</h3>
   <p>Hub Finder Pro is an optional subscription. Payments are processed by Apple (App Store) or Google (Google Play) under their terms; we never receive your payment card or billing address. RevenueCat manages subscription status for us. It receives a random anonymous user ID created by its SDK, your purchase history for the App (product, price, currency, dates, renewal and refund status, transaction IDs), device and app information, and your IP address. We use it to unlock Pro features, restore purchases, prevent fraud, and measure how the subscription performs.</p>
 
-  <h3>2.6 Information that stays on your device</h3>
-  <p>The GitHub username you may enter, your to-dos, focus history, streaks, digest topics, watchlist and settings are stored only on your device. Uninstalling the App deletes them.</p>
+  <h3>2.6 Information stored on your device</h3>
+  <p>The GitHub username you may enter, your focus history, streaks, digest topics, watchlist and settings are stored on your device, and the username never leaves it. Uninstalling the App deletes this local data. The analytics described in 2.1 include the names of your digest topics and of the repositories you add to or remove from your watchlist, but not the rest of this data.</p>
 
   <h3>2.7 GitHub</h3>
   <p>Searches, profiles, repositories, organizations and trending lists are loaded by the App directly from GitHub (github.com and api.github.com). GitHub receives those requests and your IP address and handles them under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. We do not receive or store your searches.</p>
@@ -64,7 +66,7 @@
     <table>
       <tr><th>Purpose</th><th>Data</th><th>Legal basis (where GDPR or similar laws apply)</th></tr>
       <tr><td>Provide the App and its features, including notifications and Pro</td><td>Purchase history, identifiers, push token</td><td>Performance of a contract</td></tr>
-      <tr><td>Understand usage and improve the App</td><td>Usage events, user properties, identifiers, advertising ID (Android)</td><td>Legitimate interests</td></tr>
+      <tr><td>Understand usage and improve the App</td><td>Usage events, user properties, digest topics, watchlist repository names, approximate location, identifiers, advertising ID (Android)</td><td>Legitimate interests</td></tr>
       <tr><td>Fix crashes and improve performance</td><td>Crash and performance data</td><td>Legitimate interests</td></tr>
       <tr><td>Prevent fraud and comply with the law</td><td>Purchase history, identifiers</td><td>Legitimate interests and legal obligations</td></tr>
     </table>
