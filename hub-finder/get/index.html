@@ -39,12 +39,9 @@
       var android = "https://play.google.com/store/apps/details?id=tech.bunnie.hub_finder&referrer=" + encodeURIComponent(referrer);
       var ua = navigator.userAgent || "";
       var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var isApple = isIOS || /Macintosh|Mac OS X/.test(ua);
       var isAndroid = /Android/.test(ua);
-      if (isIOS) {
-        location.replace(ios);
-      } else if (isAndroid) {
-        location.replace(android);
-      }
+      location.replace(isAndroid || !isApple ? android : ios);
       window.__stores = { ios: ios, android: android };
     })();
   </script>
