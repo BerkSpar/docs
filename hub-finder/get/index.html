@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Hub Finder</title>
+  <meta name="description" content="Hub Finder: trending GitHub repos and dev tools, explained like a human. Free on iOS and Android.">
+  <meta property="og:title" content="Hub Finder">
+  <meta property="og:description" content="Trending GitHub repos and dev tools, explained like a human. Free on iOS and Android.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .stores {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 24px 0;
+    }
+    .store {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: var(--fg);
+      color: var(--bg);
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+  <script>
+    (function () {
+      var raw = new URLSearchParams(location.search).get("c") || "web";
+      var c = /^[a-z0-9_]{1,40}$/.test(raw) ? raw : "web";
+      var source = c.split("_")[0];
+      var ios = "https://apps.apple.com/app/apple-store/id6473225993?pt=126424534&ct=" + c + "&mt=8";
+      var referrer = "utm_source=" + source + "&utm_medium=social&utm_campaign=" + c;
+      var android = "https://play.google.com/store/apps/details?id=tech.bunnie.hub_finder&referrer=" + encodeURIComponent(referrer);
+      var ua = navigator.userAgent || "";
+      var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/.test(ua);
+      if (isIOS) {
+        location.replace(ios);
+      } else if (isAndroid) {
+        location.replace(android);
+      }
+      window.__stores = { ios: ios, android: android };
+    })();
+  </script>
+</head>
+<body>
+<main>
+  <h1>Hub Finder</h1>
+  <p class="meta">Trending GitHub repos and dev tools, explained like a human. Free on iOS and Android.</p>
+  <div class="stores">
+    <a class="store" id="ios" href="https://apps.apple.com/app/apple-store/id6473225993?pt=126424534&amp;ct=web&amp;mt=8">Download on the App Store</a>
+    <a class="store" id="android" href="https://play.google.com/store/apps/details?id=tech.bunnie.hub_finder">Get it on Google Play</a>
+  </div>
+  <script>
+    document.getElementById("ios").href = window.__stores.ios;
+    document.getElementById("android").href = window.__stores.android;
+  </script>
+</main>
+</body>
+</html>
